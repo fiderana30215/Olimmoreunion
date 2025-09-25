@@ -1,0 +1,140 @@
+@import "tailwindcss";
+@import "swiper/css/pagination";
+@import "swiper/css/scrollbar";
+@import "swiper/css";
+@import "swiper/css/effect-coverflow";
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: "Cormorant Garamond", "serif";
+}
+
+ :root {
+    --primary-blue: #1e3a8a;
+    --secondary-blue: #3b82f6;
+    --accent-gold: #f59e0b;
+    --dark-gray: #1f2937;
+    --light-gray: #f8fafc;
+    --white: #ffffff;
+    --text-dark: #374151;
+    --text-light: #6b7280;
+    --coloris-blue: #CDD6DF;
+  
+}
+
+@theme {
+  --color-primary-blue: #1e3a8a;
+  --color-secondary-blue: #3b82f6;
+  --color-secondary-light: #F0FFFF;
+  --color-accent-gold: #f59e0b;
+  --color-dark-gray: #1f2937;
+  --color-c0: #BB6F58;
+  --color-c1: #E8E8E8;
+  --color-c2: #CDD6DF;
+  --color-c3: #A6A6A6;
+  --color-c4: #3D3D3D;
+  --color-c5: #2A2B2D;
+}
+
+.bg-gradient-main {
+  background: linear-gradient(45deg, var(--coloris-blue), var(--white));
+}
+
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #444;
+
+  /* Center slide text vertically */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.input {
+  @apply w-full p-2 border border-gray-300 rounded;
+}
+
+.highlight {
+  background-color: #d1fae5; /* Tailwind green-100 */
+  animation: fadeHighlight 2s ease-out;
+}
+
+button {
+  cursor: pointer;
+}
+
+@keyframes fadeHighlight {
+  0% {
+    background-color: #d1fae5;
+  }
+  100% {
+    background-color: transparent;
+  }
+}
+
+/*#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+  drop-shadow(1px 1px red) drop-shadow(1px -1px red)
+    drop-shadow(-1px 1px red) drop-shadow(-1px -1px red);
+ filter: drop-shadow(1px 1px red) drop-shadow(1px -1px red)
+    drop-shadow(-1px 1px red) drop-shadow(-1px -1px red);
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+*/
